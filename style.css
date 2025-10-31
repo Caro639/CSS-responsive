@@ -1,0 +1,182 @@
+body {
+  background-color: black;
+  color: white;
+  margin: 0 auto;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.header {
+  background: url("./image/clavier.webp") no-repeat center center;
+  background-size: cover;
+  height: 400px;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: 3em;
+  text-align: center;
+  padding-block: 173px;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.5em;
+  padding: 5px;
+}
+
+.p_green {
+  background-color: turquoise;
+  padding: 10px;
+  font-size: 1.5em;
+}
+
+.comment {
+  color: turquoise;
+  font-size: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.section_p {
+  border-bottom: solid 1px white;
+  background-color: black;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.img_woman {
+  background-image: url("./image/woman.webp");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position-x: center;
+  background-position-y: -80px;
+  height: 535px;
+}
+
+.img_woman p {
+  text-align: center;
+}
+
+.figcaption {
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 0px;
+}
+
+/* .img_woman {
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+figure {
+  max-width: 100%;
+  margin: auto;
+}
+
+figure img {
+  max-width: 80%;
+  height: auto;
+  margin: -20px auto;
+  display: block;
+  z-index: 1;
+  position: relative;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 30px;
+} */
+
+button {
+  background-color: turquoise;
+}
+
+button:hover {
+  background-color: black;
+}
+
+.button-pay {
+  display: flex;
+  flex-direction: column;
+  margin: 40px auto;
+  width: fit-content;
+}
+
+.button-line {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.button-line a {
+  padding-top: 8px;
+}
+
+.img_woman p {
+  text-align: center;
+}
+
+.text-turquoise {
+  color: turquoise;
+}
+
+.text-turquoise span {
+  color: white;
+}
+
+.table {
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid rgb(140 140 140);
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  align-content: center;
+}
+
+th,
+td {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+}
+
+td:last-of-type {
+  text-align: center;
+}
+
+footer {
+  border-top: solid 1px white;
+  height: 150px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  font-size: 1em;
+}
+
+footer div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 75px auto;
+}
